@@ -1,12 +1,11 @@
 {
- "versionCode": 6,
- "versionName": "0.6",
- "file": "home-remote-0.6.apk",
- "size": 6190800,
- "sha256": "ff4d1c17ec33f39e7f4e593c758afe75a24512a4fad302733d0b5b992cbab482",
+ "versionCode": 7,
+ "versionName": "0.7",
+ "file": "home-remote-0.7.apk",
+ "size": 6198993,
+ "sha256": "b802a0e714f229f2479d800ca94ba03dba3f79e4ff4ade7d4930a54b69d68d2e",
  "notes": [
-  "小米登入：多試幾種拿通行證的方法，登入過不用重來",
-  "不用你做的步驟，不會再叫你做",
-  "每次打開 App 都會查有沒有新版"
+  "可以控制掃拖機器人：開始、暫停、回去充電、吸力、掃拖方式",
+  "可以說「開始掃地」「叫掃地機回去充電」"
  ]
 }
