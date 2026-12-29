@@ -1,11 +1,12 @@
 {
- "versionCode": 5,
- "versionName": "0.5",
- "file": "home-remote-0.5.apk",
- "size": 6186705,
- "sha256": "d4518268b0a6a3635ff8d9cd8492922327d097e110ec243f62f990f2c85b8374",
+ "versionCode": 6,
+ "versionName": "0.6",
+ "file": "home-remote-0.6.apk",
+ "size": 6190800,
+ "sha256": "ff4d1c17ec33f39e7f4e593c758afe75a24512a4fad302733d0b5b992cbab482",
  "notes": [
-  "可以在手機上直接更新",
-  "小米登入後會自己接回 App"
+  "小米登入：多試幾種拿通行證的方法，登入過不用重來",
+  "不用你做的步驟，不會再叫你做",
+  "每次打開 App 都會查有沒有新版"
  ]
 }
