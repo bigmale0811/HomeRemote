@@ -1,11 +1,11 @@
 {
- "versionCode": 7,
- "versionName": "0.7",
- "file": "home-remote-0.7.apk",
- "size": 6198993,
- "sha256": "b802a0e714f229f2479d800ca94ba03dba3f79e4ff4ade7d4930a54b69d68d2e",
+ "versionCode": 8,
+ "versionName": "0.8",
+ "file": "home-remote-0.8.apk",
+ "size": 6198991,
+ "sha256": "24890d57372247f2e98a585b34308a64cd648aa4bc33a12077e3a9c6c5d429de",
  "notes": [
-  "可以控制掃拖機器人：開始、暫停、回去充電、吸力、掃拖方式",
-  "可以說「開始掃地」「叫掃地機回去充電」"
+  "打開 App 就會跟上米家和 Panasonic IoT 改過的名稱，不用再按重新找家電",
+  "在這裡自己改過的名稱會留著，編輯頁可以改回跟著原廠"
  ]
 }
